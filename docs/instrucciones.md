@@ -38,12 +38,16 @@ No necesitas apagar el servidor Docker para usar Git. Puedes abrir una segunda p
 git status
 ```
 
-(Verás carlos2.png como modificado y docs/instrucciones.md sin seguimiento).Prepara todos los archivos actuales para el guardado:PowerShellgit add .
-
-**Guarda esta versión**: En tu historial local con un mensaje descriptivo:
+(Verás carlos2.png como modificado y docs/instrucciones.md sin seguimiento).Prepara todos los archivos actuales para el guardado:
 
 ```PowerShell
-git commit -m "Punto de partida antes de actualizar learning.php"
+git add .
+```
+
+**Guarda esta versión**: En tu historial local con un mensaje descriptivo..
+
+```PowerShell
+git commit -m "Punto de partida antes de actualizar el sitio web"
 ```
 
 **Verificación**: Al ejecutar git status nuevamente, mostrará nothing to commit, working tree clean y el asterisco junto a main en la barra inferior izquierda desaparecerá.
